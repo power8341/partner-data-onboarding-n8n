@@ -29,7 +29,7 @@ return [{ json: {
   message: 'Partner load finished: ' + valid + ' rows loaded, ' + rejected.length + ' rejected.' + (lines.length ? '\\n' + lines.join('\\n') : ''),
 } }];`;
 
-const PG = { postgres: { id: 'pgBeloyLocal01', name: 'Postgres beloy' } };
+const PG = { postgres: { id: 'pgPartnersLocal01', name: 'Postgres partners' } };
 let n = 0;
 const pos = (x, y) => [x, y];
 const node = (name, type, typeVersion, position, parameters, extra = {}) =>
