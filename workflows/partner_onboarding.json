@@ -200,8 +200,8 @@
       },
       "credentials": {
         "postgres": {
-          "id": "pgBeloyLocal01",
-          "name": "Postgres beloy"
+          "id": "pgPartnersLocal01",
+          "name": "Postgres partners"
         }
       }
     },
@@ -223,8 +223,8 @@
       },
       "credentials": {
         "postgres": {
-          "id": "pgBeloyLocal01",
-          "name": "Postgres beloy"
+          "id": "pgPartnersLocal01",
+          "name": "Postgres partners"
         }
       }
     },
@@ -260,8 +260,8 @@
       },
       "credentials": {
         "postgres": {
-          "id": "pgBeloyLocal01",
-          "name": "Postgres beloy"
+          "id": "pgPartnersLocal01",
+          "name": "Postgres partners"
         }
       }
     },
