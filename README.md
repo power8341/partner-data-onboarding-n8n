@@ -47,14 +47,14 @@ docker compose up -d
 1. Open http://localhost:5678 and create the n8n owner account.
 2. Import the Postgres credential and the workflow:
    ```bash
-   docker compose exec n8n n8n import:credentials --input=/credentials/postgres_beloy.json
+   docker compose exec n8n n8n import:credentials --input=/credentials/postgres_partners.json
    docker compose exec n8n n8n import:workflow --input=/workflows/partner_onboarding.json
    ```
 3. Open the workflow "Partner data onboarding" in n8n and click **Execute workflow**.
 4. Check the database:
    ```bash
-   docker compose exec postgres psql -U beloy -d partners -c "select partner, count(*) from policies group by 1;"
-   docker compose exec postgres psql -U beloy -d partners -c "select partner, reason from rejected_rows;"
+   docker compose exec postgres psql -U partners -d partners -c "select partner, count(*) from policies group by 1;"
+   docker compose exec postgres psql -U partners -d partners -c "select partner, reason from rejected_rows;"
    ```
 5. Optional: enable the "Send alert to Slack" node and paste your Slack incoming webhook URL.
 
