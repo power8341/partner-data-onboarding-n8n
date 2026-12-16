@@ -16,6 +16,8 @@ flowchart LR
     IF -- no --> R[(rejected_rows<br/>with reason)]
     V --> S[Run summary] --> L[(load_runs)] --> SL[Slack alert]
 ```
+A SUCESSFUL RUN IN n8n
+![Workflow run](docs/workflow_run.png)
 
 ## What it does
 
